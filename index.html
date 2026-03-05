@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiero ser Distribuidor</title>
+<style>
+/* ===== Body y contenedor ===== */
+body{
+  font-family: Arial, sans-serif;
+  margin:0;
+  background:#f4f6f8;
+}
+
+.header{
+  background:#003A8F;
+  color:white;
+  padding:15px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.logo{
+  height:50px;
+}
+
+/* ===== Contenedor de formulario ===== */
+.container{
+  max-width:1200px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,.1);
+  box-sizing:border-box;
+  overflow-x:auto;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+}
+
+/* ===== Secciones ===== */
+.section{
+  margin-bottom:30px;
+}
+
+.section-title{
+  color:#003A8F;
+  border-bottom:2px solid #E30613;
+  padding-bottom:5px;
+  margin-bottom:15px;
+  font-size:18px;
+}
+
+/* ===== Preguntas en horizontal ===== */
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap:20px;
+  margin-top:10px;
+}
+
+input, select, textarea{
+  width:100%;
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  box-sizing:border-box;
+}
+
+textarea{
+  height:80px;
+}
+
+.btn-primary{
+  background:#E30613;
+  color:white;
+  border:none;
+  padding:12px;
+  margin-top:15px;
+  cursor:pointer;
+  font-weight:bold;
+  border-radius:6px;
+  width:200px;
+}
+
+.resultado{
+  margin-top:15px;
+  padding:15px;
+  border-left:5px solid #003A8F;
+  font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <img src="LogoCoflex.png" class="logo">
+  <h2>Quiero ser Distribuidor</h2>
+</header>
+
+<div class="container">
+  <form id="formDistribuidor">
+
+    <!-- ================= DIAGNOSTICO ================= -->
+    <section class="section">
+      <h3 class="section-title">Diagnóstico de Compra</h3>
+      <div class="grid">
+        <div>
+          <label>¿Actualmente compras Coflex?</label>
+          <select id="compraCoflex" name="compraCoflex">
+            <option value="">Seleccione</option>
+            <option>SI</option>
+            <option>NO</option>
+          </select>
+        </div>
+        <div>
+          <label>¿Quién es su proveedor actual de Coflex?</label>
+          <input id="proveedor" name="proveedor">
+        </div>
+        <div>
+          <label>¿Cuál es el total de SKUs de la marca en su inventario?</label>
+          <input type="number" id="skus" name="skus">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section class="section">
+      <h3 class="section-title">Datos del Contacto</h3>
+      <div class="grid">
+        <div>
+          <label>Región</label>
+          <select id="region" name="region">
+            <option value="">Seleccione</option>
+            <option>NORESTE</option>
+            <option>NOROESTE</option>
+            <option>SURESTE</option>
+            <option>OCCIDENTE</option>
+            <option>CENTRO</option>
+            <option>ORIENTE</option>
+            <option>CDMEXICO</option>
+          </select>
+        </div>
+        <div>
+          <label>Nombre Completo</label>
+          <input id="nombre" name="nombre">
+        </div>
+        <div>
+          <label>Correo electrónico</label>
+          <input type="email" id="correo" name="correo">
+        </div>
+        <div>
+          <label>Teléfono celular</label>
+          <input type="tel" id="telefono" name="telefono">
+        </div>
+        <div>
+          <label>¿Cómo prefieres que te contactemos?</label>
+          <select id="contactoPreferido" name="contactoPreferido">
+            <option value="">Seleccione</option>
+            <option>Correo electronico</option>
+            <option>celular</option>
+            <option>whatsapp</option>
+            <option>visita</option>
+            <option>cualquiera</option>
+          </select>
+        </div>
+        <div>
+          <label>Actividad principal del negocio</label>
+          <select id="actividadPrincipal" name="actividadPrincipal">
+            <option value="">Seleccione</option>
+            <option>Detallista</option>
+            <option>Mayorista</option>
+            <option>Otro</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEGOCIO ================= -->
+    <section class="section">
+      <h3 class="section-title">Información del Negocio</h3>
+      <div class="grid">
+        <div>
+          <label>Giro del negocio</label>
+          <select id="giro" name="giro">
+            <option value="">Seleccione</option>
+            <option>Ferretería</option>
+            <option>Plomería</option>
+            <option>Materiales de Construcción</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div>
+          <label>Nombre Comercial</label>
+          <input id="nombreComercial" name="nombreComercial">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INFRAESTRUCTURA ================= -->
+    <section class="section">
+      <h3 class="section-title">Infraestructura y Alcance Comercial</h3>
+      <div class="grid">
+        <div>
+          <label>Puntos de venta o centros de distribución</label>
+          <input type="number" id="sucursales" name="sucursales">
+        </div>
+        <div>
+          <label>M² piso de venta o bodega</label>
+          <input type="number" id="metros" name="metros">
+        </div>
+        <div>
+          <label>Flota de vehículos para distribución</label>
+          <input type="number" id="vehiculos" name="vehiculos">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CAPACIDAD ================= -->
+    <section class="section">
+      <h3 class="section-title">Capacidad Operativa y Humana</h3>
+      <div class="grid">
+        <div>
+          <label>Número de empleados</label>
+          <input type="number" id="empleados" name="empleados">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MERCADO ================= -->
+    <section class="section">
+      <h3 class="section-title">Posicionamiento en el Mercado</h3>
+      <div class="grid">
+        <div>
+          <label>3 marcas principales que representan mayor volumen</label>
+          <textarea id="marcas" name="marcas"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DOMICILIO ================= -->
+    <section class="section">
+      <h3 class="section-title">Domicilio del Negocio</h3>
+      <div class="grid">
+        <div>
+          <label>Código Postal</label>
+          <input id="cp" name="cp" maxlength="5">
+        </div>
+        <div>
+          <label>Municipio</label>
+          <input id="municipio" readonly name="municipio">
+        </div>
+        <div>
+          <label>Estado</label>
+          <input id="estado" readonly name="estado">
+        </div>
+        <div>
+          <label>Calle</label>
+          <input id="calle" name="calle">
+        </div>
+        <div>
+          <label>No. exterior</label>
+          <input id="noExt" name="noExt">
+        </div>
+        <div>
+          <label>No. interior</label>
+          <input id="noInt" name="noInt">
+        </div>
+        <div>
+          <label>Colonia</label>
+          <input id="colonia" name="colonia">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EVALUACIÓN ================= -->
+    <section class="section">
+      <h3 class="section-title">Evaluación Interna</h3>
+      <div class="grid">
+        <div>
+          <div id="resultadoEvaluacion" class="resultado"></div>
+          <button type="button" class="btn-primary" id="btnEvaluar">Evaluar Prospecto</button>
+        </div>
+      </div>
+      <button type="submit" class="btn-primary">Guardar Registro</button>
+    </section>
+
+  </form>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+  // ===== Evaluación del prospecto =====
+  function evaluarDistribuidor() {
+    const skus = parseInt(document.getElementById('skus').value);
+    const sucursales = parseInt(document.getElementById('sucursales').value);
+    const vehiculos = parseInt(document.getElementById('vehiculos').value);
+    const empleados = parseInt(document.getElementById('empleados').value);
+
+    if (isNaN(skus) || isNaN(sucursales) || isNaN(vehiculos) || isNaN(empleados)) {
+      alert("Por favor completa todos los campos numéricos para evaluar.");
+      return;
+    }
+
+    let score = 0;
+    if (skus >= 70) score += 25;
+    if (sucursales >= 1) score += 25;
+    if (vehiculos >= 1) score += 25;
+    if (empleados >= 5) score += 25;
+
+    const porcentaje = (score / 100) * 100;
+    const resultado = document.getElementById('resultadoEvaluacion');
+    resultado.innerHTML = `Resultado: ${porcentaje}%`;
+
+    if(porcentaje < 50){
+      resultado.style.background = "#ffe6e6"; 
+      resultado.style.borderColor = "red";
+      resultado.innerHTML += " - No cumple los requisitos mínimos";
+    } else if(porcentaje < 75){
+      resultado.style.background = "#fff0e6"; 
+      resultado.style.borderColor = "orange";
+      resultado.innerHTML += " - Cumple parcialmente";
+    } else {
+      resultado.style.background = "#e6ffe6"; 
+      resultado.style.borderColor = "green";
+      resultado.innerHTML += " - ¡Cumple los requisitos!";
+    }
+  }
+
+  document.getElementById("btnEvaluar").addEventListener("click", evaluarDistribuidor);
+
+  // ===== Guardar formulario en localStorage =====
+  document.getElementById("formDistribuidor").addEventListener("submit", function(e){
+    e.preventDefault();
+    const datos = Object.fromEntries(new FormData(this).entries());
+    let registros = JSON.parse(localStorage.getItem("distribuidores")) || [];
+    registros.push(datos);
+    localStorage.setItem("distribuidores", JSON.stringify(registros));
+    alert("Registro guardado");
+  });
+
+});
+</script>
+
+</body>
+</html>
