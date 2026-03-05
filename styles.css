@@ -1,0 +1,89 @@
+/* ===== Body y contenedor general ===== */
+body{
+  font-family: Arial;
+  background:#f4f6f8;
+  margin:0;
+  min-height:100vh; /* Asegura que ocupe toda la pantalla */
+  display:flex;
+  flex-direction:column;
+}
+
+.header{
+  background:#003A8F;
+  color:white;
+  padding:15px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  flex-shrink:0; /* No se encoge */
+}
+
+.logo{
+  height:50px;
+}
+
+/* Container principal ocupa toda la pantalla disponible */
+.container{
+  flex:1; /* Ocupa todo el espacio vertical disponible */
+  display:flex;
+  justify-content:center;
+  align-items:flex-start; /* empieza desde arriba */
+  padding:20px;
+  overflow:auto; /* scroll si el contenido supera la pantalla */
+}
+
+/* Formulario ocupa todo el ancho posible */
+form{
+  width:100%;
+  max-width:900px; /* puedes ajustar ancho máximo */
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+/* ===== Secciones ===== */
+.section{
+  margin-bottom:30px;
+}
+
+.section-title{
+  color:#003A8F;
+  border-bottom:2px solid #E30613;
+  padding-bottom:5px;
+  margin-bottom:15px;
+  font-size:18px;
+}
+
+/* ===== Inputs y botones ===== */
+input, select, textarea{
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  box-sizing:border-box;
+}
+
+textarea{
+  height:80px;
+}
+
+.btn-primary{
+  background:#E30613;
+  color:white;
+  border:none;
+  padding:12px;
+  margin-top:15px;
+  width:100%;
+  cursor:pointer;
+  font-weight:bold;
+  border-radius:6px;
+}
+
+.resultado{
+  margin-top:15px;
+  padding:15px;
+  background:#eef3ff;
+  border-left:5px solid #003A8F;
+}
